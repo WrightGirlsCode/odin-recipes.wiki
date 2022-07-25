@@ -1,0 +1,2 @@
+Welcome to the odin-recipes wiki!
+This was the first Odin project to do, and it was exercising HTML, Git usage/navigation, and Github navigation skills. (It's just three recipe sites with an images folder)
